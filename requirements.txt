@@ -1,0 +1,4 @@
+mediapipe>=0.10.30,<0.11
+# MediaPipe depends on contrib; use this single GUI build of OpenCV
+opencv-contrib-python>=4.11,<5
+numpy>=1.26,<3
